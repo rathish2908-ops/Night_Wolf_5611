@@ -1,0 +1,6 @@
+{
+  "name": "SmartDrive AI",
+  "description": "Vehicle Safety Voice Alert System with overspeed, upcoming turn, and sudden movement detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
